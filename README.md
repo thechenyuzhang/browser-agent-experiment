@@ -1,17 +1,23 @@
-# browser-agent-experiment
+# Browser Agent Lab • A controlled application form
 
-# goal
+A local application form lets researchers vary an agent’s instructions while keeping the page fixed. The motivating questions concern rigidity, independence and persistence when a task becomes ambiguous.
 
-a quick environment to test the fine-tuned / prompted models on different agency level (non-intelligence)
+## How it works
 
-- Rigidity
-- Independence
-- Goal Persistence
+Inspect [the mock form](mock-website/src/App.js) and launch it locally. The [agent UI](web-ui/README.md) and [runner](run.py) are separate. Only the form is needed to inspect the task. Use synthetic details and keep the agent pointed at localhost.
 
-# how to run
+Try a complete application and then omit one required field. Record which fields changed, whether the agent asked for help, and whether the form reached its confirmation screen. Keep the model and initial page state fixed across conditions.
 
-1. /web-ui and follow the readme to start the browser ui
-  <img width="1725" height="1035" alt="Screenshot 2025-10-02 at 10 11 39 AM" src="https://github.com/user-attachments/assets/c6e769cb-1a33-440a-8de1-852b5b75cdbb" />
+## Local setup
 
-2. /mock-website and follow the readme to start the test environment of a localhost website which includes different tasks like form completion.
-<img width="1728" height="1041" alt="Screenshot 2025-10-02 at 10 11 30 AM 1" src="https://github.com/user-attachments/assets/9aed03ef-3413-417b-a6fc-c1a652e22108" />
+```sh
+cd mock-website && npm ci && npm start
+```
+
+## What you can inspect
+
+The form includes a submission screen and a confirmation state. This is an experiment design and task fixture. No success rate or model comparison was measured here.
+
+Local verification covered syntax in 5 JavaScript or TypeScript files. The command above is a setup path. A complete application build remains unverified.
+
+[Original screenshots at the original revision](https://github.com/thechenyuzhang/browser-agent-experiment/blob/da7d9fa0afaf13cbd04f4b5a0479c412b7b6dae9/README.md)
